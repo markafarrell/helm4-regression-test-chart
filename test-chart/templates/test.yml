@@ -1,0 +1,7 @@
+---
+apiVersion: test.com/v1alpha1
+kind: TEST
+metadata:
+  name: {{ .Release.Name }}-test
+spec:
+  testProperty: {{ .Values.testProperty }}
